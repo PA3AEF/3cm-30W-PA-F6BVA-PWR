@@ -5,10 +5,10 @@ Power supply for F6BVA Amp
 ## Project Status
 
 - [ ] Concept
-- [ ] Design
+- [X] Design
 - [ ] Prototype
 - [ ] Testing
-- [ ] Release
+- [X] Release
 
 ## Structure
 
